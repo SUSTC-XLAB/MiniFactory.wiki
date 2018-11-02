@@ -1,0 +1,1 @@
+![image1](https://github.com/SUSTC-XLAB/MiniFactory/blob/wiki-edit/figure1.png)
